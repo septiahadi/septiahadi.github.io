@@ -191,85 +191,89 @@
       </div>
     </div>
 
-    <!-- ================= TAB 2: SHOP (DENGAN GAMBAR CUSTOM) ================= -->
+    <!-- ================= TAB 2: SHOP (GRID 2 KOLOM + GAMBAR + JUDUL) ================= -->
     <div id="panel-shop" class="tab-panel panel-hidden">
-      <div class="mb-4 px-1">
+      <div class="mb-5 px-1">
         <p class="text-xs text-muted leading-relaxed">
           Kumpulan kamera, gadget, dan perlengkapan harian yang aku pakai.
         </p>
       </div>
 
-      <div class="space-y-8">
-        <!-- 01 / CAMERA & PHOTOGRAPHY GEAR -->
-        <section>
-          <h3 class="font-mono text-[11px] uppercase tracking-widest text-muted mb-3 px-1">
-            01 / CAMERA & PHOTOGRAPHY
-          </h3>
-          <div class="space-y-2.5">
-            
-            <!-- Item 1 -->
-            <a href="#" target="_blank" rel="noopener" class="group flex items-center justify-between p-3 rounded-xl bg-surface border border-border hover:border-ink transition">
-              <div class="flex items-center gap-3.5 min-w-0">
-                <!-- Ganti src dengan path/URL gambar produk -->
-                <img 
-                  src="./gear-a6400.jpg" 
-                  alt="Sony Alpha a6400" 
-                  class="w-14 h-14 rounded-lg object-cover bg-canvas border border-border shrink-0 group-hover:scale-105 transition-transform duration-300"
-                />
-                <div class="min-w-0">
-                  <div class="text-sm font-semibold truncate">Sony Alpha a6400</div>
-                  <div class="text-xs text-muted truncate">Main Mirrorless Camera Body</div>
-                </div>
-              </div>
-              <i data-lucide="arrow-up-right" class="w-4 h-4 text-muted group-hover:text-ink shrink-0 ml-2 transition"></i>
-            </a>
+      <!-- Grid 2 Kolom (Scroll ke bawah) -->
+      <div class="grid grid-cols-2 gap-3.5">
 
-            <!-- Item 2 -->
-            <a href="#" target="_blank" rel="noopener" class="group flex items-center justify-between p-3 rounded-xl bg-surface border border-border hover:border-ink transition">
-              <div class="flex items-center gap-3.5 min-w-0">
-                <!-- Ganti src dengan path/URL gambar produk -->
-                <img 
-                  src="./gear-35mm.jpg" 
-                  alt="7Artisans 35mm Lens" 
-                  class="w-14 h-14 rounded-lg object-cover bg-canvas border border-border shrink-0 group-hover:scale-105 transition-transform duration-300"
-                />
-                <div class="min-w-0">
-                  <div class="text-sm font-semibold truncate">7Artisans 35mm Lens</div>
-                  <div class="text-xs text-muted truncate">Daily & Street Prime Lens</div>
-                </div>
-              </div>
-              <i data-lucide="arrow-up-right" class="w-4 h-4 text-muted group-hover:text-ink shrink-0 ml-2 transition"></i>
-            </a>
-
+        <!-- Kotak 1 -->
+        <a href="#" target="_blank" rel="noopener" class="group flex flex-col rounded-2xl bg-surface border border-border overflow-hidden hover:border-ink transition">
+          <div class="relative aspect-square w-full bg-canvas overflow-hidden border-b border-border">
+            <img 
+              src="./gear-a6400.jpg" 
+              alt="Sony Alpha a6400" 
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
+            <div class="absolute top-2.5 right-2.5 p-1.5 rounded-lg bg-surface/90 backdrop-blur-sm border border-border text-muted group-hover:text-ink transition">
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+            </div>
           </div>
-        </section>
-
-        <!-- 02 / DAILY TECH & EDC -->
-        <section>
-          <h3 class="font-mono text-[11px] uppercase tracking-widest text-muted mb-3 px-1">
-            02 / DAILY TECH & EDC
-          </h3>
-          <div class="space-y-2.5">
-            
-            <!-- Item 3 -->
-            <a href="#" target="_blank" rel="noopener" class="group flex items-center justify-between p-3 rounded-xl bg-surface border border-border hover:border-ink transition">
-              <div class="flex items-center gap-3.5 min-w-0">
-                <!-- Ganti src dengan path/URL gambar produk -->
-                <img 
-                  src="./gear-xiaomi.jpg" 
-                  alt="Xiaomi 17T" 
-                  class="w-14 h-14 rounded-lg object-cover bg-canvas border border-border shrink-0 group-hover:scale-105 transition-transform duration-300"
-                />
-                <div class="min-w-0">
-                  <div class="text-sm font-semibold truncate">Xiaomi 17T</div>
-                  <div class="text-xs text-muted truncate">Mobile Street Photography & Daily Driver</div>
-                </div>
-              </div>
-              <i data-lucide="arrow-up-right" class="w-4 h-4 text-muted group-hover:text-ink shrink-0 ml-2 transition"></i>
-            </a>
-
+          <div class="p-3.5">
+            <h4 class="text-sm font-semibold text-ink leading-snug line-clamp-2">Sony Alpha a6400</h4>
+            <p class="text-[11px] text-muted mt-1 line-clamp-1">Mirrorless Camera</p>
           </div>
-        </section>
+        </a>
+
+        <!-- Kotak 2 -->
+        <a href="#" target="_blank" rel="noopener" class="group flex flex-col rounded-2xl bg-surface border border-border overflow-hidden hover:border-ink transition">
+          <div class="relative aspect-square w-full bg-canvas overflow-hidden border-b border-border">
+            <img 
+              src="./gear-35mm.jpg" 
+              alt="7Artisans 35mm Lens" 
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
+            <div class="absolute top-2.5 right-2.5 p-1.5 rounded-lg bg-surface/90 backdrop-blur-sm border border-border text-muted group-hover:text-ink transition">
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+            </div>
+          </div>
+          <div class="p-3.5">
+            <h4 class="text-sm font-semibold text-ink leading-snug line-clamp-2">7Artisans 35mm</h4>
+            <p class="text-[11px] text-muted mt-1 line-clamp-1">Daily Prime Lens</p>
+          </div>
+        </a>
+
+        <!-- Kotak 3 -->
+        <a href="#" target="_blank" rel="noopener" class="group flex flex-col rounded-2xl bg-surface border border-border overflow-hidden hover:border-ink transition">
+          <div class="relative aspect-square w-full bg-canvas overflow-hidden border-b border-border">
+            <img 
+              src="./gear-xiaomi.jpg" 
+              alt="Xiaomi 17T" 
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
+            <div class="absolute top-2.5 right-2.5 p-1.5 rounded-lg bg-surface/90 backdrop-blur-sm border border-border text-muted group-hover:text-ink transition">
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+            </div>
+          </div>
+          <div class="p-3.5">
+            <h4 class="text-sm font-semibold text-ink leading-snug line-clamp-2">Xiaomi 17T</h4>
+            <p class="text-[11px] text-muted mt-1 line-clamp-1">Daily Smartphone</p>
+          </div>
+        </a>
+
+        <!-- Kotak 4 (Contoh slot tambahan) -->
+        <a href="#" target="_blank" rel="noopener" class="group flex flex-col rounded-2xl bg-surface border border-border overflow-hidden hover:border-ink transition">
+          <div class="relative aspect-square w-full bg-canvas overflow-hidden border-b border-border">
+            <img 
+              src="./gear-item4.jpg" 
+              alt="Nama Barang 4" 
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
+            <div class="absolute top-2.5 right-2.5 p-1.5 rounded-lg bg-surface/90 backdrop-blur-sm border border-border text-muted group-hover:text-ink transition">
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+            </div>
+          </div>
+          <div class="p-3.5">
+            <h4 class="text-sm font-semibold text-ink leading-snug line-clamp-2">Nama Barang 4</h4>
+            <p class="text-[11px] text-muted mt-1 line-clamp-1">Kategori / Keterangan</p>
+          </div>
+        </a>
+
       </div>
     </div>
 

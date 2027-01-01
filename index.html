@@ -1,459 +1,585 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id" class="scroll-smooth">
 <head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Septia Hadi</title>
-  <meta name="description" content="Septia Hadi Wardana">
-  <meta name="keywords" content="Septia Hadi">
-
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/favicon.png" rel="apple-touch-icon">
-
-  <!-- Fonts (single consolidated import) -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Septia Hadi — Geological Engineer & Spatial Specialist</title>
+  <meta name="description" content="Selected engineering, mining operations, GIS, and research projects by Septia Hadi." />
+  
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@400;500;600&family=Raleway:wght@400;600;700&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
 
-  <!-- Preload hero image to improve LCP -->
-  <link rel="preload" as="image" href="assets/img/hero-img-5.jpg" imagesrcset="assets/img/hero-img-5.jpg 1200w" imagesizes="100vw">
-
-  <!-- Vendor CSS (only used libs) -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-
-  <!-- Main CSS -->
-  <link href="assets/css/main.css" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            canvas: '#F8F8F6',
+            ink: '#141413',
+            muted: '#666662',
+            border: '#E5E4E0',
+            surface: '#FFFFFF',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .project-hidden {
+      display: none !important;
+    }
+  </style>
 </head>
+<body class="bg-canvas text-ink antialiased selection:bg-ink selection:text-canvas">
 
-<body class="index-page">
-  <!-- ============================ HEADER ============================ -->
-  <header id="header" class="header d-flex align-items-center sticky-top">
-    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
-
-      <a href="index.html" class="logo d-flex align-items-center" aria-label="Go to Home">
-        <h1 class="sitename mb-0">Septia Hadi</h1>
+  <!-- Top Minimal Navigation -->
+  <nav class="sticky top-0 z-20 bg-canvas/90 backdrop-blur-md border-b border-border">
+    <div class="max-w-3xl mx-auto px-5 h-14 flex items-center justify-between">
+      <a href="#" class="font-mono text-xs font-medium tracking-tight text-ink">
+        septiahadi<span class="text-muted">.github.io</span>
       </a>
-
-      <nav id="navmenu" class="navmenu" aria-label="Primary">
-        <ul>
-          <li><a href="#hero" class="active">Home</a></li>
-          <li><a href="#portfolio">Work</a></li>
-          <li><a href="library.html">Library</a></li>
-          <li><a href="research.html">Research Lab</a></li>
-          <li><a href="about.html">About</a></li>
-        </ul>
-        <button class="mobile-nav-toggle d-xl-none" aria-label="Toggle navigation" aria-expanded="false">
-          <i class="bi bi-list" aria-hidden="true"></i>
-        </button>
-      </nav>
-
+      <div class="flex items-center gap-4 sm:gap-5 text-xs font-medium text-muted">
+        <a href="#projects" class="hover:text-ink transition">Projects</a>
+        <a href="#notes" class="hover:text-ink transition">Notes</a>
+        <a href="#recognition" class="hover:text-ink transition">Recognition</a>
+        <a href="./links" class="font-mono text-[11px] px-2.5 py-1 rounded-md border border-border bg-surface text-ink hover:border-ink transition">
+          /links
+        </a>
+      </div>
     </div>
-  </header>
+  </nav>
 
-  <main class="main">
+  <!-- Main Container -->
+  <main class="max-w-3xl mx-auto px-5 py-12 sm:py-16">
 
-    <!-- ============================= HERO ============================= -->
-    <section id="hero" class="hero section dark-background">
-      <img src="assets/img/hero-img-5.jpg" alt="Hero background" data-aos="fade-in" width="1200" height="675">
+    <!-- 1. HERO & POSITIONING -->
+    <header class="mb-14">
+      <div class="inline-flex items-center gap-2 font-mono text-[11px] text-muted px-2.5 py-1 rounded-md bg-surface border border-border mb-5">
+        <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+        <span>Geological Engineer · Spatial & Mining Operations</span>
+      </div>
 
-      <div class="container d-flex flex-column align-items-start justify-content-start text-start" data-aos="fade-up" data-aos-delay="80">
-        <h1>Hi there... I'm</h1>
-        <h2>Septia Hadi</h2>
-        <p><span class="normal-font">A Geoscientist · GIS &amp; Data Enthusiast · </span></p>
-        <p><span class="normal-font">Data Visualization &amp; Creative Design · AI Explorer · </span></p>
-        <p><span class="typed" data-typed-items="Teach on the side, Sharing what I learn, Exploring with AI"></span></p>
+      <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-ink mb-4">
+        Septia Hadi Wardana
+      </h1>
 
-        <div class="social-links mt-3">
-          <a href="https://www.behance.net/septiahadi" target="_blank" rel="noopener" class="me-3" aria-label="Behance">
-            <i class="bi bi-behance" aria-hidden="true"></i>
-          </a>
-          <a href="https://github.com/septiahadi" target="_blank" rel="noopener" class="me-3" aria-label="GitHub">
-            <i class="bi bi-github" aria-hidden="true"></i>
-          </a>
-          <a href="https://medium.com/@septiahadi" target="_blank" rel="noopener" class="me-3" aria-label="Medium">
-            <i class="bi bi-medium" aria-hidden="true"></i>
-          </a>
-          <a href="https://www.researchgate.net/profile/Septia-Hadi-Wardana" target="_blank" rel="noopener" class="me-3" aria-label="ResearchGate">
-            <i class="bi bi-mortarboard" aria-hidden="true"></i>
-          </a>
-          <a href="https://www.instagram.com/septiahadi_" target="_blank" rel="noopener" class="me-3" aria-label="Instagram">
-            <i class="bi bi-instagram" aria-hidden="true"></i>
-          </a>
-          <!-- Threads optional
-          <a href="https://threads.net/@septiahadi_" target="_blank" rel="noopener" class="me-3" aria-label="Threads">
-            <i class="bi bi-threads" aria-hidden="true"></i>
-          </a>
-          -->
+      <p class="text-sm sm:text-base text-ink/80 leading-relaxed max-w-2xl mb-7">
+        Geological Engineer with field experience in mining pit control, geospatial analysis (GIS), and technical compliance. Focused on turning field and spatial data into practical engineering decisions.
+      </p>
+
+      <!-- Deretan Link Profil Akademik, Visual & Profesional -->
+      <div class="flex flex-wrap items-center gap-2.5">
+        <a href="https://linkedin.com/in/username" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-ink text-canvas text-xs font-medium hover:bg-ink/90 transition shadow-sm">
+          <i data-lucide="linkedin" class="w-3.5 h-3.5"></i>
+          <span>LinkedIn</span>
+        </a>
+
+        <a href="https://www.researchgate.net/profile/username" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-surface border border-border text-ink text-xs font-medium hover:border-ink transition">
+          <i data-lucide="book-open" class="w-3.5 h-3.5 text-muted"></i>
+          <span>ResearchGate</span>
+        </a>
+
+        <a href="https://www.behance.net/username" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-surface border border-border text-ink text-xs font-medium hover:border-ink transition">
+          <i data-lucide="layout-grid" class="w-3.5 h-3.5 text-muted"></i>
+          <span>Behance</span>
+        </a>
+
+        <button type="button" onclick="copyEmail()" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-surface border border-border text-muted hover:text-ink text-xs font-mono hover:border-ink transition">
+          <i data-lucide="mail" class="w-3.5 h-3.5 text-ink"></i>
+          <span id="copyEmailText">septiahadi.w.06@gmail.com</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- 2. 01 / SELECTED PROJECTS -->
+    <section id="projects" class="mb-16 scroll-mt-20">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+        <h2 class="font-mono text-xs uppercase tracking-widest text-muted">
+          01 / Selected Projects
+        </h2>
+
+        <!-- Filter Tabs -->
+        <div class="inline-flex flex-wrap p-1 rounded-xl bg-border/60 border border-border self-start">
+          <button type="button" data-filter="all" onclick="filterProjects('all')" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-surface text-ink shadow-sm transition">
+            All
+          </button>
+          <button type="button" data-filter="mining" onclick="filterProjects('mining')" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-medium text-muted hover:text-ink transition">
+            Mining & Geology
+          </button>
+          <button type="button" data-filter="gis" onclick="filterProjects('gis')" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-medium text-muted hover:text-ink transition">
+            GIS & Data
+          </button>
+          <button type="button" data-filter="consulting" onclick="filterProjects('consulting')" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-medium text-muted hover:text-ink transition">
+            Consulting
+          </button>
         </div>
       </div>
-    </section>
 
-    <!-- ========================== WORK / PORTFOLIO ========================== -->
-    <section id="portfolio" class="portfolio section" style="padding-top:32px; padding-bottom:32px;">
-      <div class="container">
-        <div class="card shadow-sm border rounded-3 p-4 p-md-5 my-2">
+      <!-- Project Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
 
-          <div class="section-title" data-aos="fade-up">
-            <h2>Work</h2>
-            <p>Selected projects and case studies where I apply geoscience, data, and design to solve real problems.</p>
-          </div>
+        <!-- Project 1 -->
+        <article data-category="mining" class="project-card flex flex-col justify-between rounded-2xl bg-surface border border-border overflow-hidden hover:border-ink transition">
+          <div>
+            <div class="aspect-[16/10] w-full bg-canvas border-b border-border overflow-hidden relative">
+              <img 
+                src="./assets/project-pitcontrol.jpg" 
+                alt="Pit Control & Fleet Optimization" 
+                class="w-full h-full object-cover"
+              />
+              <span class="absolute top-3 left-3 font-mono text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-md bg-surface/95 backdrop-blur-sm border border-border text-ink">
+                Mining Operations
+              </span>
+            </div>
 
-          <!-- Filters -->
-          <ul class="portfolio-filters isotope-filters" role="tablist" aria-label="Portfolio filters" data-aos="fade-up" data-aos-delay="100">
-            <li class="filter-btn filter-active" data-filter="*">All</li>
-            <li class="filter-btn" data-filter=".geoscience">Geoscience</li>
-            <li class="filter-btn" data-filter=".gis">GIS</li>
-            <li class="filter-btn" data-filter=".data">Data</li>
-            <li class="filter-btn" data-filter=".consulting">Consulting</li>
-          </ul>
-
-          <!-- Grid -->
-          <div class="row gy-4 isotope-container" id="portfolio-grid" data-aos="fade-up" data-aos-delay="200">
-
-<!-- ====== PORTFOLIO GEOSCIENCE DARI BAWAH KE ATAS ============================================================================ -->
-            <!-- GEOSCIENCE 6 -->
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item geoscience" data-date="2025-08-31" aria-label="Geological and Structure Cross Section Restoration of The Anticline Zone">
-              <div class="card h-100 shadow-sm border rounded-3 overflow-hidden">
-                <a href="assets/img/portfolio/thesis-mapping.jpg" class="glightbox" data-gallery="portfolio-gallery-app" aria-label="Preview Thesis Structure">
-                  <img src="assets/img/portfolio/thesis-mapping.jpg" class="card-img-top" alt="Cross-section restoration — Handil Bakti" loading="lazy">
-                </a>
-                <div class="card-body d-flex flex-column">
-                  <h4 class="card-title mb-2">Geological and Structure Cross Section Restoration of The Anticline Zone</h4>
-                  <div class="project-links d-flex flex-wrap gap-2 mb-2">
-                    <a class="btn btn-sm btn-dark" href="https://www.behance.net/gallery/226907647/Geological-Mapping-of-Anticline-Zone-in-Palaran-Borneo" target="_blank" rel="noopener">Behance</a>
-                    <a class="btn btn-sm btn-dark" href="https://www.researchgate.net/profile/Septia-Hadi-Wardana" target="_blank" rel="noopener">ResearchGate</a>
-                  </div>
-                  <p class="card-text mb-3">Portfolio featuring a geologic map, stratigraphy, and structural study of Palaran, alongside a restored Handil Bakti anticline cross-section with field-validated interpretation.</p>
-                  <ul class="tools list-unstyled d-flex flex-wrap gap-2 mt-auto mb-0">
-                    <li><span class="badge rounded-pill text-bg-light">ArcGIS</span></li>
-                    <li><span class="badge rounded-pill text-bg-light">GeoRose</span></li>
-                    <li><span class="badge rounded-pill text-bg-light">Higgins &amp; Kink Method</span></li>
-                    <li><span class="badge rounded-pill text-bg-light">Lineament &amp; 3D Analysis</span></li>
-                  </ul>
-                </div>
+            <div class="p-5 pb-4">
+              <div class="flex flex-wrap gap-1.5 font-mono text-[10px] text-muted mb-2.5">
+                <span>#PitControl</span>
+                <span>·</span>
+                <span>#FleetMatching</span>
               </div>
-            </div>
-
-            <!-- GEOSCIENCE 5 -->
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item geoscience" data-date="2025-08-24" aria-label="Geology and Utilization of Mineral Resources in Bukit Raya, East Borneo">
-              <div class="card h-100 shadow-sm border rounded-3 overflow-hidden">
-                <a href="assets/img/portfolio/C resources.jpg" class="glightbox" data-gallery="portfolio-gallery-app" aria-label="Preview Mineral C Utilization">
-                  <img src="assets/img/portfolio/C resources.jpg" class="card-img-top" alt="C Mineral Resources — Bukit Raya" loading="lazy">
-                </a>
-                <div class="card-body d-flex flex-column">
-                  <h4 class="card-title mb-2">Geology and Utilization of Mineral Resources in Bukit Raya, East Borneo</h4>
-                  <div class="project-links d-flex flex-wrap gap-2 mb-2">
-                    <a class="btn btn-sm btn-dark" href="https://e-journals.unmul.ac.id/index.php/TG/article/view/6450" target="_blank" rel="noopener">e-Journal Unmul</a>
-                  </div>
-                  <p class="card-text mb-3">Geology and utilization of C-type mineral deposits in Bukit Raya and Kutai Kartanegara, covering methods, feasibility, and local resource context.</p>
-                  <ul class="tools list-unstyled d-flex flex-wrap gap-2 mt-auto mb-0">
-                    <li><span class="badge rounded-pill text-bg-light">ArcGIS/QGIS</span></li>
-                    <li><span class="badge rounded-pill text-bg-light">Granulometry</span></li>
-                    <li><span class="badge rounded-pill text-bg-light">XRD</span></li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-            <!-- GEOSCINCE 4 -->
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item geoscience" data-date="2025-08-18" aria-label="Short-term Mine Planning: Forecasting">
-              <div class="card h-100 shadow-sm border rounded-3 overflow-hidden">
-                <a href="assets/img/portfolio/short-term-forecasting.png" class="glightbox" data-gallery="portfolio-gallery-app" aria-label="Preview Short-term Forecasting">
-                  <img src="assets/img/portfolio/short-term-forecasting.png" class="card-img-top" alt="Short-term Mine Planning — Forecasting" loading="lazy">
-                </a>
-                <div class="card-body d-flex flex-column">
-                  <h4 class="card-title mb-2">Short-term Mine Planning: Forecasting</h4>
-                  <div class="project-links d-flex flex-wrap gap-2 mb-2">
-                    <a class="btn btn-sm btn-dark" href="https://drive.google.com/file/d/1YYc7R0ngNl-bxmYIabHUtcRuqEPh7b5A/view?usp=sharing" target="_blank" rel="noopener">More</a>
-                  </div>
-                  <p class="card-text mb-3">Daily-monthly production forecasting with ore quality constraints, safety windows, and haul cycle variability.</p>
-                  <ul class="tools list-unstyled d-flex flex-wrap gap-2 mt-auto mb-0">
-                    <li><span class="badge rounded-pill text-bg-light">Excel</span></li>
-                    <li><span class="badge rounded-pill text-bg-light">Mine Planning</span></li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-            <!-- GEOSCIENCE 3 -->
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item geoscience" data-date="2025-08-12" aria-label="Mining Improvement: Shift Change Optimization">
-              <div class="card h-100 shadow-sm border rounded-3 overflow-hidden">
-                <a href="assets/img/portfolio/improvement.png" class="glightbox" data-gallery="portfolio-gallery-app" aria-label="Preview Mining Improvement">
-                  <img src="assets/img/portfolio/improvement.png" class="card-img-top" alt="Mining Improvement — Shift Change" loading="lazy">
-                </a>
-                <div class="card-body d-flex flex-column">
-                  <h4 class="card-title mb-2">Mining Improvement: Shift Change Optimization</h4>
-                  <div class="project-links d-flex flex-wrap gap-2 mb-2">
-                    <a class="btn btn-sm btn-dark" href="https://drive.google.com/file/d/1AMleddajtrNzSu20CA59-ZBj1AzIqWbc/view?usp=sharing" target="_blank" rel="noopener">More</a>
-                  </div>
-                  <p class="card-text mb-3">Reduced Loss Time from 8.8% → 0% by optimizing P5M duration and coordination windows on Panel 2 (F4.3 &amp; F4.4).</p>
-                  <ul class="tools list-unstyled d-flex flex-wrap gap-2 mt-auto mb-0">
-                    <li><span class="badge rounded-pill text-bg-light">Excel</span></li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-            <!-- GEOSCIENCE 2 -->
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item geoscience" data-date="2025-08-05" aria-label="BESR &amp; Stripping Ratio Pit Limit">
-              <div class="card h-100 shadow-sm border rounded-3 overflow-hidden">
-                <a href="assets/img/portfolio/besr.png" class="glightbox" data-gallery="portfolio-gallery-insight" aria-label="Preview BESR">
-                  <img src="assets/img/portfolio/besr.png" class="card-img-top" alt="BESR &amp; Pit Limit" loading="lazy">
-                </a>
-                <div class="card-body d-flex flex-column">
-                  <h4 class="card-title mb-2">BESR &amp; Stripping Ratio Pit Limit</h4>
-                  <div class="project-links d-flex flex-wrap gap-2 mb-2">
-                    <a class="btn btn-sm btn-dark" href="https://septiahadi.medium.com/besr-break-even-stripping-ratio-stripping-ratio-pit-limit-mineportofolio-337b28f79fb4" target="_blank" rel="noopener">Medium</a>
-                  </div>
-                  <p class="card-text mb-3">Economic cut-off analysis for open-pit operations—balancing overburden movement vs. recoverable ore to set pit limits.</p>
-                  <ul class="tools list-unstyled d-flex flex-wrap gap-2 mt-auto mb-0">
-                    <li><span class="badge rounded-pill text-bg-light">Excel</span></li>
-                    <li><span class="badge rounded-pill text-bg-light">Scheduling</span></li>
-                    <li><span class="badge rounded-pill text-bg-light">Mine Planning</span></li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-            <!-- GEOSCIENCE 1 -->
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item geoscience" data-date="2025-07-28" aria-label="Long-term Mine Planning Flow">
-              <div class="card h-100 shadow-sm border rounded-3 overflow-hidden">
-                <a href="assets/img/portfolio/long-term-process.png" class="glightbox" data-gallery="portfolio-gallery-insight" aria-label="Preview Long-term Planning">
-                  <img src="assets/img/portfolio/long-term-process.png" class="card-img-top" alt="Long-term planning flow" loading="lazy">
-                </a>
-                <div class="card-body d-flex flex-column">
-                  <h4 class="card-title mb-2">Long-term Mine Planning Flow</h4>
-                  <div class="project-links d-flex flex-wrap gap-2 mb-2">
-                    <a class="btn btn-sm btn-dark" href="https://septiahadi.medium.com/long-term-mine-planning-flow-process-9f9b1337d91e" target="_blank" rel="noopener">Medium</a>
-                  </div>
-                  <p class="card-text mb-3">Resource modeling, production scheduling, infra planning, and risk controls with environment &amp; geotech guardrails.</p>
-                  <ul class="tools list-unstyled d-flex flex-wrap gap-2 mt-auto mb-0">
-                    <li><span class="badge rounded-pill text-bg-light">MineSched/Whittle*</span></li>
-                    <li><span class="badge rounded-pill text-bg-light">AutoCAD</span></li>
-                    <li><span class="badge rounded-pill text-bg-light">Excel</span></li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-<!-- ====== PORTFOLIO GIS DARI BAWAH KE ATAS ============================================================================ -->
-            <!-- GIS 3 -->
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item gis" data-date="2025-09-25" aria-label="Mapping Using Drone">
-              <div class="card h-100 shadow-sm border rounded-3 overflow-hidden">
-                <a href="assets/img/portfolio/drone mapping.jpg" class="glightbox" data-gallery="portfolio-gallery-insight" aria-label="Preview Drone Mapping">
-                  <img src="assets/img/portfolio/drone mapping.jpg" class="card-img-top" alt="Drone mapping — Teluk Bintuni" loading="lazy">
-                </a>
-                <div class="card-body d-flex flex-column">
-                  <h4 class="card-title mb-2">Drone Photogrammetry & 3D Reconstruction</h4>
-                  <div class="project-links d-flex flex-wrap gap-2 mb-2">
-                    <a class="btn btn-sm btn-dark" href="https://www.behance.net/gallery/234887809/Drone-Photogrammetry-3D-Reconstruction" target="_blank" rel="noopener">Behance</a>
-                  </div>
-                  <p class="card-text mb-3">This project demonstrates the complete workflow, from raw aerial data to final geospatial ouputs.</p>
-                  <ul class="tools list-unstyled d-flex flex-wrap gap-2 mt-auto mb-0">
-                    <li><span class="badge rounded-pill text-bg-light">Agisoft Metashape</span></li>
-                    <li><span class="badge rounded-pill text-bg-light">ArcGIS</span></li>
-                    <li><span class="badge rounded-pill text-bg-light">Adobe Illustrator</span></li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-            <!-- GIS 2 -->
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item gis" data-date="2025-09-10" aria-label="Cemetery Mapping &amp; Plot Classification — GIS Technical Project">
-              <div class="card h-100 shadow-sm border rounded-3 overflow-hidden">
-                <a href="assets/img/portfolio/Cemetary2.jpg" class="glightbox" data-gallery="portfolio-gallery-insight" aria-label="Preview Drone Mapping">
-                  <img src="assets/img/portfolio/Cemetary2.jpg" class="card-img-top" alt="Cemetery mapping project" loading="lazy">
-                </a>
-                <div class="card-body d-flex flex-column">
-                  <h4 class="card-title mb-2">Cemetery Mapping &amp; Plot Classification</h4>
-                  <div class="project-links d-flex flex-wrap gap-2 mb-2">
-                    <a class="btn btn-sm btn-dark" href="https://www.behance.net/gallery/234263651/Cemetery-Mapping-Plot-Classification-GIS-Project" target="_blank" rel="noopener">Behance</a>
-                  </div>
-                  <p class="card-text mb-3">Cemetery Mapping project showcasing digitization, classification, and spatial analysis skills in QGIS. Created as part of a GIS technical test.</p>
-                  <ul class="tools list-unstyled d-flex flex-wrap gap-2 mt-auto mb-0">
-                    <li><span class="badge rounded-pill text-bg-light">ArcGIS/QGIS</span></li>
-                    <li><span class="badge rounded-pill text-bg-light">Adobe Illustrator</span></li>
-                    <li><span class="badge rounded-pill text-bg-light">CSV/GeoTIFF</span></li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-            <!-- GIS 1 -->
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item gis" data-date="2025-07-14" aria-label="GIS Analysis of Erosivity and Runoff Water Calculation in the Gunung Lingai Area">
-              <div class="card h-100 shadow-sm border rounded-3 overflow-hidden">
-                <a href="assets/img/portfolio/erosivitas.jpg" class="glightbox" data-gallery="portfolio-gallery-app" aria-label="Preview Erosivity GIS">
-                  <img src="assets/img/portfolio/erosivitas.jpg" class="card-img-top" alt="Erosivity &amp; runoff — GIS" loading="lazy">
-                </a>
-                <div class="card-body d-flex flex-column">
-                  <h4 class="card-title mb-2">GIS Analysis of Erosivity and Runoff Water Calculation in the Gunung Lingai Area</h4>
-                  <div class="project-links d-flex flex-wrap gap-2 mb-2">
-                    <a class="btn btn-sm btn-dark" href="https://drive.google.com/file/d/1UuHQykqvflIzIGz6r37oJo85gh1WY4OM/view?usp=sharing" target="_blank" rel="noopener">ResearchGate</a>
-                  </div>
-                  <p class="card-text mb-3">Spatial analysis of erosivity and runoff for Gunung Lingai, Samarinda DEM/precip inputs and hydrologic indices.</p>
-                  <ul class="tools list-unstyled d-flex flex-wrap gap-2 mt-auto mb-0">
-                    <li><span class="badge rounded-pill text-bg-light">ArcGIS/QGIS</span></li>
-                    <li><span class="badge rounded-pill text-bg-light">DEM</span></li>
-                    <li><span class="badge rounded-pill text-bg-light">USLE Method</span></li>
-                    <li><span class="badge rounded-pill text-bg-light">Mapping</span></li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-<!-- ====== PORTFOLIO CONSULTING DARI BAWAH KE ATAS ============================================================================ -->
-            <!-- CONSULTING 1 -->
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item consulting" data-date="2024-09-10" aria-label="Brand Identity of YADA Certify & Business Service">
-              <div class="card h-100 shadow-sm border rounded-3 overflow-hidden">
-                <a href="assets/img/portfolio/yada brand guideline.jpg" class="glightbox" data-gallery="portfolio-gallery-insight" aria-label="Preview Drone Mapping">
-                  <img src="assets/img/portfolio/yada brand guideline.jpg" class="card-img-top" alt="Cemetery mapping project" loading="lazy">
-                </a>
-                <div class="card-body d-flex flex-column">
-                  <h4 class="card-title mb-2">Brand Identity of YADA Certify & Business Service</h4>
-                  <div class="project-links d-flex flex-wrap gap-2 mb-2">
-                    <a class="btn btn-sm btn-dark" href="https://www.behance.net/gallery/233051169/Brand-Identity-of-YADA-Certify-Business-Service" target="_blank" rel="noopener">Behance</a>
-                  </div>
-                  <p class="card-text mb-3">Developed the brand identity for YADA Certify, a startup providing certification and business licensing services, with a focus on clarity and professionalism.</p>
-                  <ul class="tools list-unstyled d-flex flex-wrap gap-2 mt-auto mb-0">
-                    <li><span class="badge rounded-pill text-bg-light">Adobe Photoshop</span></li>
-                    <li><span class="badge rounded-pill text-bg-light">Adobe Illustrator</span></li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-          </div><!-- /#portfolio-grid -->
-        </div><!-- /.card -->
-      </div><!-- /.container -->
-    </section>
-
-    <!-- ============================ ABOUT PREVIEW =========================== -->
-    <section id="about-preview" class="about-preview section" style="padding-top:32px; padding-bottom:32px;">
-      <div class="container">
-        <div class="card shadow-sm border rounded-3 p-4 p-md-5 my-2">
-          <div class="row align-items-center g-4">
-            <div class="col-md-4 text-center">
-              <img src="assets/img/Profile-hadi.png" alt="Portrait of Septia Hadi Wardana" class="img-fluid rounded-circle shadow-sm" style="max-width: 160px;" loading="lazy">
-            </div>
-            <div class="col-md-8">
-              <h2>About</h2>
-              <p class="text-muted mb-3">
-                Hi there! I work at the intersection of geoscience, data, visualization, and AI to create projects that make science easier to see and understand. Let’s explore my portfolio!
+              <h3 class="text-base font-bold text-ink leading-snug mb-2">
+                Shift-Change Optimization & Fleet Matching — Site Tabang
+              </h3>
+              <p class="text-xs text-muted leading-relaxed">
+                Managed staging plans and fleet matching for Liebherr 9200/9300 & Komatsu PC2000 loaders with XCMG 130/100, CAT 777, and HD785 haulers—increasing effective working hours by <strong class="text-ink font-semibold">13.6%</strong>.
               </p>
-              <a href="about.html" class="btn btn-dark btn-sm" aria-label="More about Septia Hadi">More →</a>
             </div>
           </div>
-        </div><!-- /.card -->
+
+          <div class="px-5 py-3.5 bg-canvas/50 border-t border-border flex flex-wrap items-center gap-2">
+            <a href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-surface border border-border text-[11px] font-medium text-ink hover:border-ink transition">
+              <i data-lucide="file-text" class="w-3 h-3 text-muted"></i>
+              <span>Case Study</span>
+              <i data-lucide="arrow-up-right" class="w-3 h-3 text-muted"></i>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-surface border border-border text-[11px] font-medium text-ink hover:border-ink transition">
+              <i data-lucide="image" class="w-3 h-3 text-muted"></i>
+              <span>Poster (Behance)</span>
+              <i data-lucide="arrow-up-right" class="w-3 h-3 text-muted"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article data-category="gis" class="project-card flex flex-col justify-between rounded-2xl bg-surface border border-border overflow-hidden hover:border-ink transition">
+          <div>
+            <div class="aspect-[16/10] w-full bg-canvas border-b border-border overflow-hidden relative">
+              <img 
+                src="./assets/project-uhi.jpg" 
+                alt="Urban Heat Island Analysis IKN" 
+                class="w-full h-full object-cover"
+              />
+              <span class="absolute top-3 left-3 font-mono text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-md bg-surface/95 backdrop-blur-sm border border-border text-ink">
+                GIS & Spatial Analysis
+              </span>
+            </div>
+
+            <div class="p-5 pb-4">
+              <div class="flex flex-wrap gap-1.5 font-mono text-[10px] text-muted mb-2.5">
+                <span>#QGIS</span>
+                <span>·</span>
+                <span>#RemoteSensing</span>
+                <span>·</span>
+                <span>#Python</span>
+              </div>
+              <h3 class="text-base font-bold text-ink leading-snug mb-2">
+                Urban Heat Island (UHI) Spatial Dynamics — IKN Kalimantan
+              </h3>
+              <p class="text-xs text-muted leading-relaxed">
+                Multi-temporal geospatial modeling and land surface temperature validation to evaluate thermal shifts and spatial transformation across Ibu Kota Nusantara.
+              </p>
+            </div>
+          </div>
+
+          <div class="px-5 py-3.5 bg-canvas/50 border-t border-border flex flex-wrap items-center gap-2">
+            <a href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-surface border border-border text-[11px] font-medium text-ink hover:border-ink transition">
+              <i data-lucide="book-open" class="w-3 h-3 text-muted"></i>
+              <span>Article (ResearchGate)</span>
+              <i data-lucide="arrow-up-right" class="w-3 h-3 text-muted"></i>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-surface border border-border text-[11px] font-medium text-ink hover:border-ink transition">
+              <i data-lucide="image" class="w-3 h-3 text-muted"></i>
+              <span>Map Poster</span>
+              <i data-lucide="arrow-up-right" class="w-3 h-3 text-muted"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article data-category="mining" class="project-card flex flex-col justify-between rounded-2xl bg-surface border border-border overflow-hidden hover:border-ink transition">
+          <div>
+            <div class="aspect-[16/10] w-full bg-canvas border-b border-border overflow-hidden relative">
+              <img 
+                src="./assets/project-geology.jpg" 
+                alt="Geological Exploration & Structural Mapping" 
+                class="w-full h-full object-cover"
+              />
+              <span class="absolute top-3 left-3 font-mono text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-md bg-surface/95 backdrop-blur-sm border border-border text-ink">
+                Field Geology
+              </span>
+            </div>
+
+            <div class="p-5 pb-4">
+              <div class="flex flex-wrap gap-1.5 font-mono text-[10px] text-muted mb-2.5">
+                <span>#StructuralMapping</span>
+                <span>·</span>
+                <span>#ArcGIS</span>
+              </div>
+              <h3 class="text-base font-bold text-ink leading-snug mb-2">
+                Geological Exploration & Structural Mapping — Samarinda & Marangkayu
+              </h3>
+              <p class="text-xs text-muted leading-relaxed">
+                Surface geological mapping and structural data acquisition across the Samarinda Anticlinorium (Palaran) and Marangkayu resource blocks, plus wellsite core/cutting logging.
+              </p>
+            </div>
+          </div>
+
+          <div class="px-5 py-3.5 bg-canvas/50 border-t border-border flex flex-wrap items-center gap-2">
+            <a href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-surface border border-border text-[11px] font-medium text-ink hover:border-ink transition">
+              <i data-lucide="graduation-cap" class="w-3 h-3 text-muted"></i>
+              <span>Scholar / Paper</span>
+              <i data-lucide="arrow-up-right" class="w-3 h-3 text-muted"></i>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-surface border border-border text-[11px] font-medium text-ink hover:border-ink transition">
+              <i data-lucide="map" class="w-3 h-3 text-muted"></i>
+              <span>Geological Map</span>
+              <i data-lucide="arrow-up-right" class="w-3 h-3 text-muted"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article data-category="consulting" class="project-card flex flex-col justify-between rounded-2xl bg-surface border border-border overflow-hidden hover:border-ink transition">
+          <div>
+            <div class="aspect-[16/10] w-full bg-canvas border-b border-border overflow-hidden relative">
+              <img 
+                src="./assets/project-consulting.jpg" 
+                alt="Technical Compliance & Spatial Consulting" 
+                class="w-full h-full object-cover"
+              />
+              <span class="absolute top-3 left-3 font-mono text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-md bg-surface/95 backdrop-blur-sm border border-border text-ink">
+                Compliance & Spatial
+              </span>
+            </div>
+
+            <div class="p-5 pb-4">
+              <div class="flex flex-wrap gap-1.5 font-mono text-[10px] text-muted mb-2.5">
+                <span>#SMK3</span>
+                <span>·</span>
+                <span>#LPJK</span>
+                <span>·</span>
+                <span>#SpatialSolutions</span>
+              </div>
+              <h3 class="text-base font-bold text-ink leading-snug mb-2">
+                Construction Compliance & Spatial Consulting — Ciptania & YADA
+              </h3>
+              <p class="text-xs text-muted leading-relaxed">
+                Technical proposals, SMK3/K3 safety management systems, corporate engineering licensing (SBU/SKK under LPJK & BNSP), and spatial mapping solutions.
+              </p>
+            </div>
+          </div>
+
+          <div class="px-5 py-3.5 bg-canvas/50 border-t border-border flex flex-wrap items-center gap-2">
+            <a href="https://yadaconsulting.com" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-surface border border-border text-[11px] font-medium text-ink hover:border-ink transition">
+              <i data-lucide="globe" class="w-3 h-3 text-muted"></i>
+              <span>YADA Portal</span>
+              <i data-lucide="arrow-up-right" class="w-3 h-3 text-muted"></i>
+            </a>
+          </div>
+        </article>
+
       </div>
     </section>
 
-    <!-- ============================ ACTIVITY (HORIZONTAL SCROLLER) =========================== -->
-    <section id="activity" class="activity section" style="padding-top:32px; padding-bottom:32px;">
-      <div class="container">
-        <div class="card shadow-sm border rounded-3 p-4 p-md-5 my-2 position-relative">
+    <!-- 3. 02 / ENGINEERING NOTES & STUDY LOG -->
+    <section id="notes" class="mb-16 pt-10 border-t border-border scroll-mt-20">
+      <div class="flex items-center justify-between mb-6">
+        <h2 class="font-mono text-xs uppercase tracking-widest text-muted">
+          02 / Engineering Notes
+        </h2>
+        <span class="font-mono text-[11px] text-muted">Field & Technical Logs</span>
+      </div>
 
-          <div class="section-title" data-aos="fade-up">
-            <h2>Activity</h2>
-            <p>A glimpse of what I do beyond projects: volunteering, mentoring, and community engagements that keep me learning and contributing.</p>
+      <div class="space-y-2.5">
+        <button type="button" onclick="openNote('note1')" class="w-full text-left group flex items-center justify-between p-4 rounded-xl bg-surface border border-border hover:border-ink transition">
+          <div class="flex items-center gap-3.5 min-w-0">
+            <span class="font-mono text-[11px] text-muted shrink-0">NOTE 01</span>
+            <span class="text-sm font-medium text-ink truncate group-hover:underline">
+              Fleet Matching & Cycle Time Calculation in Open-Pit Mining
+            </span>
           </div>
+          <i data-lucide="file-text" class="w-4 h-4 text-muted group-hover:text-ink shrink-0 ml-3 transition"></i>
+        </button>
 
-          <!-- Controls -->
-          <button class="btn btn-light border position-absolute top-50 start-0 translate-middle-y d-none d-md-inline-flex activity-prev"
-                  type="button" aria-label="Scroll activities left" style="z-index:2;">
-            <i class="bi bi-chevron-left"></i>
-          </button>
-          <button class="btn btn-light border position-absolute top-50 end-0 translate-middle-y d-none d-md-inline-flex activity-next"
-                  type="button" aria-label="Scroll activities right" style="z-index:2;">
-            <i class="bi bi-chevron-right"></i>
-          </button>
+        <button type="button" onclick="openNote('note2')" class="w-full text-left group flex items-center justify-between p-4 rounded-xl bg-surface border border-border hover:border-ink transition">
+          <div class="flex items-center gap-3.5 min-w-0">
+            <span class="font-mono text-[11px] text-muted shrink-0">NOTE 02</span>
+            <span class="text-sm font-medium text-ink truncate group-hover:underline">
+              Spatial Data Validation Workflow in QGIS & Python
+            </span>
+          </div>
+          <i data-lucide="file-text" class="w-4 h-4 text-muted group-hover:text-ink shrink-0 ml-3 transition"></i>
+        </button>
 
-          <!-- Scroller -->
-          <div class="activity-scroller d-flex flex-nowrap gap-3 overflow-auto pb-1" role="region" aria-label="Activity list" tabindex="0" data-aos="fade-up" data-aos-delay="100" style="--activity-gap: 1rem;">
+        <a href="https://hellokorrium.substack.com" target="_blank" rel="noopener" class="group flex items-center justify-between p-4 rounded-xl bg-surface border border-border hover:border-ink transition">
+          <div class="flex items-center gap-3.5 min-w-0">
+            <span class="font-mono text-[11px] text-muted shrink-0">NOTE 03</span>
+            <span class="text-sm font-medium text-ink truncate group-hover:underline">
+              Highwall Slope Stability Monitoring Fundamentals
+            </span>
+          </div>
+          <i data-lucide="arrow-up-right" class="w-4 h-4 text-muted group-hover:text-ink shrink-0 ml-3 transition"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- 4. 03 / TALKS & RECOGNITION (DENGAN THUMBNAIL GAMBAR) + 04 / CREDENTIALS -->
+    <section id="recognition" class="pt-10 border-t border-border scroll-mt-20">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+
+        <!-- Kolom Kiri (7 Kolom): Talks, Competitions & Honors + Foto -->
+        <div class="md:col-span-7">
+          <h2 class="font-mono text-xs uppercase tracking-widest text-muted mb-4">
+            03 / Talks & Recognition
+          </h2>
+
+          <div class="divide-y divide-border/80 border-t border-b border-border/80 text-xs">
+            
             <!-- Item 1 -->
-            <div class="activity-card card h-100 shadow-sm border-0">
-              <img src="assets/img/activity/startup.jpg" class="card-img-top rounded-3" alt="Volunteer Geoscience Educator" loading="lazy">
-              <div class="card-body">
-                <h5 class="card-title mb-1">Startup Journey</h5>
-                <p class="card-text text-muted mb-0">Achieved Top 5 in 1001 Startup Digital Kalimantan by Kominfo. Currently building and running YADA Certify, a startup in certification & licensing solutions.</p>
+            <div class="py-3 flex items-center justify-between gap-3.5">
+              <div class="flex items-center gap-3 min-w-0">
+                <!-- Thumbnail Foto (Klik untuk zoom) -->
+                <button type="button" onclick="openPhoto('./assets/talk-tedx.jpg', 'Speaker / Panelist — TEDx & Technical Forum (2026)')" class="shrink-0 group relative w-11 h-11 rounded-lg overflow-hidden border border-border bg-surface">
+                  <img src="./assets/talk-tedx.jpg" alt="TEDx Speaker" class="w-full h-full object-cover group-hover:scale-110 transition-transform" />
+                </button>
+                <div class="min-w-0">
+                  <div class="font-medium text-ink leading-snug">Speaker / Panelist — TEDx & Technical Forum</div>
+                  <div class="text-muted text-[11px] mt-0.5">Topic / Event Organizer</div>
+                </div>
               </div>
+              <span class="font-mono text-[11px] text-muted shrink-0">2026</span>
             </div>
+
             <!-- Item 2 -->
-            <div class="activity-card card h-100 shadow-sm border-0">
-              <img src="assets/img/activity/shortmovie.jpg" class="card-img-top rounded-3" alt="Volunteer Geoscience Educator" loading="lazy">
-              <div class="card-body">
-                <h5 class="card-title mb-1">1st Place - Short Movie, Mulawarman Festival</h5>
-                <p class="card-text text-muted mb-0">Achieved 1st place in the Short Movie competition at Mulawarman Festival, Universitas Mulawarman. Contributed in concept development, directing, and creative storytelling.</p>
+            <div class="py-3 flex items-center justify-between gap-3.5">
+              <div class="flex items-center gap-3 min-w-0">
+                <button type="button" onclick="openPhoto('./assets/award-painting.jpg', 'Podium Winner — Visual Arts & Design Competition (2026)')" class="shrink-0 group relative w-11 h-11 rounded-lg overflow-hidden border border-border bg-surface">
+                  <img src="./assets/award-painting.jpg" alt="Competition Winner" class="w-full h-full object-cover group-hover:scale-110 transition-transform" />
+                </button>
+                <div class="min-w-0">
+                  <div class="font-medium text-ink leading-snug">Podium Winner — Visual Arts & Design Competition</div>
+                  <div class="text-muted text-[11px] mt-0.5">Annual Regional Event</div>
+                </div>
               </div>
+              <span class="font-mono text-[11px] text-muted shrink-0">2026</span>
             </div>
+
             <!-- Item 3 -->
-            <div class="activity-card card h-100 shadow-sm border-0">
-              <img src="assets/img/activity/TEDxUnmul.jpg" class="card-img-top rounded-3" alt="Volunteer Geoscience Educator" loading="lazy">
-              <div class="card-body">
-                <h5 class="card-title mb-1">TEDxUnmul Volunteer</h5>
-                <p class="card-text text-muted mb-0">Contributed as part of the creative team, handling visual design and event branding to support TEDxUnmul’s mission of spreading ideas worth sharing.</p>
+            <div class="py-3 flex items-center justify-between gap-3.5">
+              <div class="flex items-center gap-3 min-w-0">
+                <button type="button" onclick="openPhoto('./assets/program-ui.jpg', 'Selected Participant — UI Incubate Innovation Program (2026)')" class="shrink-0 group relative w-11 h-11 rounded-lg overflow-hidden border border-border bg-surface">
+                  <img src="./assets/program-ui.jpg" alt="UI Incubate" class="w-full h-full object-cover group-hover:scale-110 transition-transform" />
+                </button>
+                <div class="min-w-0">
+                  <div class="font-medium text-ink leading-snug">Selected Participant — UI Incubate Program</div>
+                  <div class="text-muted text-[11px] mt-0.5">Universitas Indonesia</div>
+                </div>
+              </div>
+              <span class="font-mono text-[11px] text-muted shrink-0">2026</span>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Kolom Kanan (5 Kolom): Education & Certifications -->
+        <div class="md:col-span-5">
+          <h2 class="font-mono text-xs uppercase tracking-widest text-muted mb-4">
+            04 / Credentials
+          </h2>
+
+          <div class="space-y-4 text-xs">
+            <div>
+              <div class="font-semibold text-ink">B.Sc. Geological Engineering</div>
+              <div class="text-muted mt-0.5">Universitas Mulawarman · GPA 3.58</div>
+            </div>
+
+            <div class="pt-3 border-t border-border/80 space-y-2 text-ink/90">
+              <div>
+                <span class="font-medium text-ink">POP Minerba</span>
+                <span class="text-muted block text-[11px]">BNSP Operational Supervisor</span>
+              </div>
+              <div>
+                <span class="font-medium text-ink">GIS & Spatial Analysis</span>
+                <span class="text-muted block text-[11px]">UNMUL Certified & UC Davis</span>
+              </div>
+              <div>
+                <span class="font-medium text-ink">Machine Learning & Python</span>
+                <span class="text-muted block text-[11px]">DeepLearning.AI & Dicoding</span>
               </div>
             </div>
-            <!-- Item 4 -->
-            <div class="activity-card card h-100 shadow-sm border-0">
-              <img src="assets/img/activity/mentoring.jpg" class="card-img-top rounded-3" alt="Volunteer Geoscience Educator" loading="lazy">
-              <div class="card-body">
-                <h5 class="card-title mb-1">Mentorship & Talks - Design Training (BEM FT, Gamakipka, etc.)</h5>
-                <p class="card-text text-muted mb-0">Provided mentorship and hands-on training in design for student organizations, helping peers build stronger creative and branding capabilities.</p>
-              </div>
-            </div>
-          </div><!-- /.activity-scroller -->
-        </div><!-- /.card -->
+          </div>
+        </div>
+
       </div>
     </section>
+
+    <!-- Footer -->
+    <footer class="mt-14 pt-6 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-muted font-mono">
+      <span>© 2027 Septia Hadi Wardana</span>
+      <span>Central Kalimantan, Indonesia</span>
+    </footer>
 
   </main>
 
-  <!-- ============================== FOOTER ============================== -->
-  <footer id="footer" class="footer accent-background">
-    <div class="container text-center">
-
-      <div class="social-links d-flex justify-content-center mb-3">
-        <a href="https://www.behance.net/septiahadi" target="_blank" rel="noopener" aria-label="Behance"><i class="bi bi-behance" aria-hidden="true"></i></a>
-        <a href="https://github.com/septiahadi" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
-        <a href="https://medium.com/@septiahadi" target="_blank" rel="noopener" aria-label="Medium"><i class="bi bi-medium" aria-hidden="true"></i></a>
-        <a href="https://www.researchgate.net/profile/Septia-Hadi-Wardana" target="_blank" rel="noopener" aria-label="ResearchGate"><i class="bi bi-mortarboard" aria-hidden="true"></i></a>
-        <a href="https://www.linkedin.com/in/septiahadi" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
-        <a href="https://www.instagram.com/septiahadi_" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+  <!-- MODAL READER UNTUK ENGINEERING NOTES -->
+  <div id="noteModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-ink/40 backdrop-blur-xs p-4" onclick="closeNote(event)">
+    <div class="bg-surface border border-border rounded-2xl max-w-lg w-full p-6 shadow-xl" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between pb-3 mb-4 border-b border-border">
+        <span id="modalTag" class="font-mono text-xs text-muted">ENGINEERING NOTE</span>
+        <button type="button" onclick="forceCloseNote()" class="p-1 rounded-lg text-muted hover:text-ink hover:bg-canvas transition">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
       </div>
+      <h3 id="modalTitle" class="text-lg font-bold text-ink mb-3">Judul Catatan</h3>
+      <div id="modalContent" class="text-xs sm:text-sm text-ink/85 leading-relaxed space-y-3 max-h-[60vh] overflow-y-auto pr-1"></div>
+    </div>
+  </div>
 
-      <hr class="my-3" style="border-color: rgba(181, 181, 181, 0.2);">
-
-      <div class="copyright">
-        <p>© 2024 - <span></span>
-          <strong class="px-1 sitename">Synthetic Lab.</strong>
-          <span>All Rights Reserved. | Design by BootstrapMade
- | Edited with Vibe Coding</span>
-        </p>
+  <!-- LIGHTBOX POP-UP UNTUK FOTO TALKS & RECOGNITION -->
+  <div id="photoModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-ink/75 backdrop-blur-xs p-4" onclick="closePhoto(event)">
+    <div class="bg-surface border border-border rounded-2xl max-w-md w-full overflow-hidden shadow-2xl" onclick="event.stopPropagation()">
+      <div class="bg-canvas aspect-[4/3] w-full overflow-hidden">
+        <img id="lightboxImg" src="" alt="Preview" class="w-full h-full object-cover" />
+      </div>
+      <div class="p-4 flex items-center justify-between gap-3">
+        <p id="lightboxCaption" class="text-xs font-medium text-ink"></p>
+        <button type="button" onclick="forceClosePhoto()" class="p-1.5 rounded-lg border border-border text-muted hover:text-ink transition shrink-0">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
       </div>
     </div>
-  </footer>
+  </div>
 
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Scroll to top">
-    <i class="bi bi-arrow-up-short" aria-hidden="true"></i>
-  </a>
+  <script>
+    lucide.createIcons();
 
-  <!-- Preloader -->
-  <div id="preloader" aria-hidden="true"></div>
+    // Filter Proyek (Fixed dengan !important)
+    function filterProjects(category) {
+      const buttons = document.querySelectorAll('.filter-btn');
+      const cards = document.querySelectorAll('.project-card');
 
-  <!-- Vendor JS (only what’s used here) -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
-  <script src="assets/vendor/aos/aos.js" defer></script>
-  <script src="assets/vendor/typed.js/typed.umd.js" defer></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js" defer></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js" defer></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
+      buttons.forEach(btn => {
+        if (btn.getAttribute('data-filter') === category) {
+          btn.classList.add('bg-surface', 'text-ink', 'shadow-sm');
+          btn.classList.remove('text-muted');
+        } else {
+          btn.classList.remove('bg-surface', 'text-ink', 'shadow-sm');
+          btn.classList.add('text-muted');
+        }
+      });
 
-  <!-- Main JS -->
-  <script src="assets/js/main.js" defer></script>
+      cards.forEach(card => {
+        const cardCategory = card.getAttribute('data-category');
+        if (category === 'all' || cardCategory === category) {
+          card.classList.remove('project-hidden');
+        } else {
+          card.classList.add('project-hidden');
+        }
+      });
+    }
+
+    // Data Catatan Engineering
+    const engineeringNotes = {
+      note1: {
+        tag: 'NOTE 01 · MINING OPERATIONS',
+        title: 'Fleet Matching & Cycle Time Calculation in Open-Pit Mining',
+        body: `
+          <p>Efisiensi operasi pemuatan dan pengangkutan (loading & hauling) sangat bergantung pada rasio kesesuaian antara kapasitas bucket excavator dan kapasitas vessel dump truck (Match Factor).</p>
+          <p><strong>Poin Utama:</strong></p>
+          <ul class="list-disc pl-4 space-y-1">
+            <li>Idealnya jumlah passing bucket berada di rentang 3–5 kali pengisian untuk meminimalkan waktu tunggu (queueing time) hauler di front loading.</li>
+            <li>Sinkronisasi waktu pergantian shift (shift-change) dan pengaturan staging area dapat memangkas idle time alat berat secara signifikan.</li>
+          </ul>
+        `
+      },
+      note2: {
+        tag: 'NOTE 02 · GIS & DATA',
+        title: 'Spatial Data Validation Workflow in QGIS & Python',
+        body: `
+          <p>Sebelum melakukan analisis spasial tingkat lanjut (seperti pemodelan UHI atau deliniasi blok eksplorasi), validasi topologi dan sistem koordinat adalah tahap krusial.</p>
+          <p><strong>Checklist Validasi:</strong></p>
+          <ul class="list-disc pl-4 space-y-1">
+            <li>Pastikan seluruh layer menggunakan proyeksi metrik yang seragam (misalnya UTM Zone 50S untuk wilayah Kalimantan Timur/Tengah).</li>
+            <li>Gunakan <em>Check Validity</em> atau skrip <code>geopandas</code> untuk mendeteksi <em>self-intersection</em> dan <em>sliver polygons</em> sebelum kalkulasi luas.</li>
+          </ul>
+        `
+      }
+    };
+
+    function openNote(noteId) {
+      const note = engineeringNotes[noteId];
+      if (!note) return;
+      document.getElementById('modalTag').textContent = note.tag;
+      document.getElementById('modalTitle').textContent = note.title;
+      document.getElementById('modalContent').innerHTML = note.body;
+      const modal = document.getElementById('noteModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function forceCloseNote() {
+      const modal = document.getElementById('noteModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function closeNote(e) {
+      if (e.target.id === 'noteModal') forceCloseNote();
+    }
+
+    // Lightbox Foto Talks & Recognition
+    function openPhoto(src, caption) {
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightboxCaption').textContent = caption;
+      const modal = document.getElementById('photoModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function forceClosePhoto() {
+      const modal = document.getElementById('photoModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function closePhoto(e) {
+      if (e.target.id === 'photoModal') forceClosePhoto();
+    }
+
+    // Copy Email
+    function copyEmail() {
+      const email = 'septiahadi.w.06@gmail.com';
+      navigator.clipboard.writeText(email).then(() => {
+        const label = document.getElementById('copyEmailText');
+        label.textContent = 'Copied to clipboard!';
+        setTimeout(() => {
+          label.textContent = email;
+        }, 2000);
+      });
+    }
+  </script>
 </body>
 </html>
